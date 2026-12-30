@@ -89,6 +89,6 @@ Explore my repositories to discover my projects.
 
 ---
 
-\<p align="center">
-&#x20; \<b>BUILD • SIMPLIFY • OPTIMIZE\</b>
-\</p>
+---
+
+### BUILD • SIMPLIFY • OPTIMIZE
