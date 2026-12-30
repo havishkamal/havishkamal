@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="banner.png" width="100%" alt="Havish Kamal - Utility Tools Developer">
+</p>
 # HAVISH KAMAL
 ### UTILITY TOOLS DEVELOPER
 
