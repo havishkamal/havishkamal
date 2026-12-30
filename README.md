@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" width="100%" alt="Havish Kamal - Utility Tools Developer"/>
+  <img src="./banner_sand.png" width="100%" alt="Havish Kamal - Utility Tools Developer"/>
 </p>
 
 <p align="center">
