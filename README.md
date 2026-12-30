@@ -1,29 +1,46 @@
+<!-- PROFILE BANNER -->
 <p align="center">
-  <img src="banner.png" width="100%" alt="Havish Kamal - Utility Tools Developer">
+  <img src="profile-banner.png" width="100%" alt="Havish Kamal - Utility Tools Developer"/>
 </p>
-# HAVISH KAMAL
-### UTILITY TOOLS DEVELOPER
 
-Building practical software and computer hardware utilities.
+<h1 align="center">HAVISH KAMAL</h1>
 
-I design, develop and publish applications that simplify computing, improve productivity and solve real-world technical problems.
+<h3 align="center">UTILITY TOOLS DEVELOPER</h3>
+
+<p align="center">
+  Building practical software and hardware utilities.
+</p>
+
+<p align="center">
+  <b>BUILD • SIMPLIFY • OPTIMIZE</b>
+</p>
 
 ---
 
-## 01. SOFTWARE UTILITIES
+## ABOUT ME
+Building practical utilities for software and computer hardware.
 
-Developing software applications and utilities across different domains.
+I focus on developing reliable, accessible and purposeful tools that simplify computing and solve real-world problems.
 
-- Productivity and automation tools
-- Developer applications
+---
+
+## DEVELOPMENT DIVISIONS
+
+### 01 — SOFTWARE UTILITIES
+
+Developing software applications and tools across different domains.
+
+- Productivity and automation applications
+- Developer tools and utilities
 - Web applications
 - AI-powered software
 - File and data management
 - Software analysis and optimization
+- General-purpose utility applications
 
-## 02. HARDWARE UTILITIES
+### 02 — HARDWARE UTILITIES
 
-Developing tools focused on computer hardware and system management.
+Developing software specifically focused on computer hardware and system management.
 
 - Hardware monitoring
 - System diagnostics
@@ -36,22 +53,45 @@ Developing tools focused on computer hardware and system management.
 
 ## TECHNOLOGY STACK
 
-- **Programming:** C, Java, Python, C++
-- **Web Development:** HTML, CSS
-- **Tools:** Git, GitHub
+**Programming Languages**
+- C
+- Java
+- Pyhton
+- C++
+
+**Web Technologies**
+- HTML
+- CSS
+
+**Development Tools**
+- Git
+- GitHub
 
 ---
 
 ## FEATURED PROJECTS
 
-Explore my repositories to discover my software and hardware utility projects.
+Explore my repositories to discover my projects.
 
 ---
 
-## CONNECT
+## CONNECT WITH ME
 
-- **Portfolio:** https://havishkamal.github.io/
-- **GitHub:** https://github.com/havishkamal
-- **LinkedIn:** https://www.linkedin.com/in/havishkamal-rajnirmal-3a7433421/
+<p align="center">
+  <a href="https://github.com/havishkamal">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://havishkamal.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
+</p>
 
 ---
+
+<p align="center">
+  <b>BUILD • SIMPLIFY • OPTIMIZE</b>
+</p>
+
+<p align="center">
+  Always learning. Always building.
+</p>
