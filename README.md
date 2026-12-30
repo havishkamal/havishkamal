@@ -1,26 +1,28 @@
-<!-- PROFILE BANNER -->
-<p align="center">
-  <img src="banner.png" width="100%" alt="Havish Kamal - Utility Tools Developer"/>
-</p>
+\<!-- PROFILE BANNER -->
 
-<h1 align="center">HAVISH KAMAL</h1>
+\<p align="center">
+&#x20; \<img src="banner.png" width="100%" alt="Havish Kamal - Utility Tools Developer"/>
+\</p>
 
-<h3 align="center">UTILITY TOOLS DEVELOPER</h3>
+\<h1 align="center">HAVISH KAMAL\</h1>
 
-<p align="center">
-  Building practical software and hardware utilities.
-</p>
+\<h3 align="center">UTILITY TOOLS DEVELOPER\</h3>
 
-<p align="center">
-  <b>BUILD • SIMPLIFY • OPTIMIZE</b>
-</p>
+\<p align="center">
+&#x20; Building practical utilities for software and computer hardware.
+\</p>
+
+\<p align="center">
+&#x20; \<b>BUILD • SIMPLIFY • OPTIMIZE\</b>
+\</p>
 
 ---
 
-## ABOUT ME
-Building practical utilities for software and computer hardware.
+## ABOUT
 
-I focus on developing reliable, accessible and purposeful tools that simplify computing and solve real-world problems.
+Building practical software and computer hardware utilities.
+
+I design, develop and publish applications that simplify computing, improve productivity and solve real-world technical problems.
 
 ---
 
@@ -30,8 +32,8 @@ I focus on developing reliable, accessible and purposeful tools that simplify co
 
 Developing software applications and tools across different domains.
 
-- Productivity and automation applications
-- Developer tools and utilities
+- Productivity and automation tools
+- Developer applications and tools
 - Web applications
 - AI-powered software
 - File and data management
@@ -40,7 +42,7 @@ Developing software applications and tools across different domains.
 
 ### 02 — HARDWARE UTILITIES
 
-Developing software specifically focused on computer hardware and system management.
+Developing tools focused on computer hardware and system management.
 
 - Hardware monitoring
 - System diagnostics
@@ -54,16 +56,19 @@ Developing software specifically focused on computer hardware and system managem
 ## TECHNOLOGY STACK
 
 **Programming Languages**
+
 - C
 - Java
-- Pyhton
+- Pyhon
 - C++
 
 **Web Technologies**
+
 - HTML
 - CSS
 
 **Development Tools**
+
 - Git
 - GitHub
 
@@ -77,21 +82,10 @@ Explore my repositories to discover my projects.
 
 ## CONNECT WITH ME
 
-<p align="center">
-  <a href="https://github.com/havishkamal">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://havishkamal.github.io/">
-    <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-  </a>
-</p>
+\<p align="center">   \<a href="[https://github.com/havishkamal](https://github.com/havishkamal)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>   \<a href="[https://www.linkedin.com/in/havishkamal-rajnirmal-3a7433421/](https://www.linkedin.com/in/havishkamal-rajnirmal-3a7433421/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="[https://havishkamal.github.io/](https://havishkamal.github.io/)">     \<img src="[https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio"/>   \</a> \</p>
 
 ---
 
-<p align="center">
-  <b>BUILD • SIMPLIFY • OPTIMIZE</b>
-</p>
-
-<p align="center">
-  Always learning. Always building.
-</p>
+\<p align="center">
+&#x20; \<b>BUILD • SIMPLIFY • OPTIMIZE\</b>
+\</p>
