@@ -78,9 +78,14 @@ Explore my repositories to discover my projects.
 
 ---
 
+
 ## CONNECT WITH ME
 
-\<p align="center">   \<a href="[https://github.com/havishkamal](https://github.com/havishkamal)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>   \<a href="[https://www.linkedin.com/in/havishkamal-rajnirmal-3a7433421/](https://www.linkedin.com/in/havishkamal-rajnirmal-3a7433421/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="[https://havishkamal.github.io/](https://havishkamal.github.io/)">     \<img src="[https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio"/>   \</a> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/havishkamal)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/havishkamal-rajnirmal-3a7433421/)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://havishkamal.github.io/)
 
 ---
 
