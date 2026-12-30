@@ -1,6 +1,6 @@
 <!-- PROFILE BANNER -->
 <p align="center">
-  <img src="profile-banner.png" width="100%" alt="Havish Kamal - Utility Tools Developer"/>
+  <img src="banner.png" width="100%" alt="Havish Kamal - Utility Tools Developer"/>
 </p>
 
 <h1 align="center">HAVISH KAMAL</h1>
