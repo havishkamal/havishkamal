@@ -1,20 +1,18 @@
-\<!-- PROFILE BANNER -->
 
-\<p align="center">
-&#x20; \<img src="banner.png" width="100%" alt="Havish Kamal - Utility Tools Developer"/>
-\</p>
+<p align="center">
+  <img src="./banner.png" width="100%" alt="Havish Kamal - Utility Tools Developer"/>
+</p>
 
-\<h1 align="center">HAVISH KAMAL\</h1>
+<h1 align="center">HAVISH KAMAL</h1>
+<h3 align="center">UTILITY TOOLS DEVELOPER</h3>
 
-\<h3 align="center">UTILITY TOOLS DEVELOPER\</h3>
+<p align="center">
+  Building practical utilities for software and computer hardware.
+</p>
 
-\<p align="center">
-&#x20; Building practical utilities for software and computer hardware.
-\</p>
-
-\<p align="center">
-&#x20; \<b>BUILD • SIMPLIFY • OPTIMIZE\</b>
-\</p>
+<p align="center">
+  <b>BUILD • SIMPLIFY • OPTIMIZE</b>
+</p>
 
 ---
 
