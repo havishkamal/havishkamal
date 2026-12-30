@@ -45,28 +45,6 @@ I design, develop and publish applications that simplify computing, improve prod
 </tr>
 </table>
 
-## Featured projects
-
-<table>
-<tr>
-<td width="33%" valign="top">
-<h3>Scroll Area to PDF</h3>
-<p>Saves the full content of a scrolling web page as a PDF.</p>
-<p><a href="https://github.com/havishkamal/scroll-to-pdf"><b>View project →</b></a></p>
-</td>
-<td width="33%" valign="top">
-<h3>URL Shortener</h3>
-<p>Shortens long URLs entered by the user.</p>
-<p><a href="https://github.com/havishkamal/url-shortner"><b>View project →</b></a></p>
-</td>
-<td width="33%" valign="top">
-<h3>Weather Dashboard</h3>
-<p>Current weather and a five-day forecast with charts for any city.</p>
-<p><a href="https://github.com/havishkamal/Weather-Dashboard"><b>View project →</b></a></p>
-</td>
-</tr>
-</table>
-
 ## Technology stack
 
 <p align="center">
